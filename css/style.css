@@ -3,14 +3,14 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg: #ffffff;
+  --bg: #fffdf8;
   --text: #1b1a18;
   --accent: #004cd8;
   --muted: #353535;
   --light: #f7f7f6;
   --border: #e8e8e4;
-  --nav-scrolled-bg: rgba(255, 255, 255, 0.96);
-  --lb-bg: #ffffff;
+  --nav-scrolled-bg: rgba(255, 253, 248, 0.96);
+  --lb-bg: #fffdf8;
   --lb-fg: #1b1a18;
   --lb-btn-bg: rgba(255, 255, 255, 0.9);
   --lb-btn-bg-strong: rgba(255, 255, 255, 0.8);
