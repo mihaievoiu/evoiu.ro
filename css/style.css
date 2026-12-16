@@ -13,7 +13,7 @@
   --lb-bg: #fffdf8;
   --lb-fg: #1b1a18;
   --lb-btn-bg: rgba(255, 255, 255, 0.9);
-  --lb-btn-bg-strong: rgba(255, 255, 255, 0.8);
+  --lb-btn-bg-strong: rgba(255, 253, 248, 0.8);
 }
 
 [data-theme="dark"] {
